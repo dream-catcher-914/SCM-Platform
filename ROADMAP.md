@@ -18,7 +18,7 @@ The product has **15 business modules**, plus a shared platform layer that all o
 
 | # | Module | Area | Milestone | Status |
 |---|---|---|---|---|
-| — | Platform (identity, RBAC, audit, events, jobs, notifications) | Shared | M0 | ⬜ |
+| — | Platform (identity, RBAC, audit, events, jobs, notifications) | Shared | M0 | 🟨 |
 | 1 | Product Catalog | Core | M1 | ⬜ |
 | 2 | Warehouses & Locations | Core | M1 | ⬜ |
 | 3 | Inventory Ledger | Core | M1 | ⬜ |
