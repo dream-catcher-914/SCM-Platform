@@ -1,0 +1,7 @@
+# Normalize line endings so files behave the same on Windows, macOS and Linux (and inside Docker).
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.ico binary
+*.pdf binary
