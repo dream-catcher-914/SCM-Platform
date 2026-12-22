@@ -67,3 +67,25 @@ cd frontend
 npm install
 npm run dev
 ```
+
+## Checks
+
+CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)) runs on every pull request and on pushes to `main`. To run the same checks locally:
+
+```bash
+# backend
+cd backend
+uv run ruff check .
+uv run ruff format --check .
+uv run mypy
+uv run pytest
+
+# frontend
+cd frontend
+npm run lint
+npm run typecheck
+npm test
+npm run build
+```
+
+CI also builds the Docker Compose stack and checks that the API, the web proxy, PostGIS and the worker all come up.
